@@ -1,0 +1,7 @@
+services:
+  adhkar-bot:
+    build: .
+    restart: always
+    env_file:
+      - .env
+    # يعمل 24/7 ويعيد التشغيل تلقائيًا عند أي توقف

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: adhkar-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/index.js
+    healthCheckPath: /
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: CHANNEL_ID
+        sync: false
+      - key: NODE_VERSION
+        value: "20"
